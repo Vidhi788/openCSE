@@ -4,6 +4,7 @@ import Link from "next/link";
 const subjects = {
   "Semester-1": [
     "Basic Electrical and Electronics",
+    "Basics of Mechanical Engineering",
     "C Programming",
     "Engineering Mathematics-1",
     "Engineering Physics",
@@ -44,6 +45,7 @@ const subjects = {
     "IoT (Internet of Things)",
     "Compiler Design",
     "Cyber Laws and Ethics",
+    "Cryptography & Network Security",
   ],
   "Semester-6": [
     "Machine Learning",
@@ -76,6 +78,7 @@ const subjectCodes: Record<string, string> = {
   "Engineering Physics": "ep",
   "Engineering Graphics & Design": "egd",
   "English Communication": "ec",
+  "Basics of Mechanical Engineering": "bme",
 
   "Digital Electronics & Logic Circuits": "delc",
   "OOPs with Java": "oops",
@@ -107,6 +110,7 @@ const subjectCodes: Record<string, string> = {
   "IoT (Internet of Things)": "iot",
   "Compiler Design": "cd",
   "Cyber Laws and Ethics": "cle",
+  "Cryptography & Network Security": "cns",
   "Machine Learning": "ml",
   "Natural Language Processing": "nlp",
   "Deep Learning": "dl",
@@ -129,9 +133,13 @@ const customHrefs: Record<string, string> = {
   "cle": "/sem5/cle",
 };
 // Available subjects
+<<<<<<< HEAD
 const available = ["ep", "c", "em1", "em2", "oops", "dsc", "coa", "os", "ml", "dops", "cd", "cle","ec","cc"];
 
 
+=======
+const available = ["ep", "c", "em1", "em2", "oops", "dsc", "coa", "os", "ml", "dops", "cd", "cle", "ec", "cc", "dbms", "bme", "cns", "vlsi", "mb"];
+>>>>>>> 9f1e2f55d5b308b1ab3ba88e557c00da6292e3ac
 
 export default function SubjectsSection() {
   return (
